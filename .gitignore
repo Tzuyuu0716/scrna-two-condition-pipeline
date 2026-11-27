@@ -1,0 +1,9 @@
+data/
+results*/
+*.h5ad
+*.rds
+*.h5
+*.zip
+__pycache__/
+.Rhistory
+.RData

@@ -1,0 +1,13 @@
+scanpy
+h5py
+python-igraph
+leidenalg
+pandas
+matplotlib
+numpy
+scipy
+statsmodels
+scikit-learn
+scikit-image
+networkx
+gseapy
